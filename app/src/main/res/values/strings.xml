@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Kōkua</string>
+    <string name="notification_listener_label">Kōkua · notification access</string>
+</resources>
